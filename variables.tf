@@ -17,8 +17,8 @@ variable "common_resource_groups" {
   }))
   nullable = false
   default = {
-    common     = { enabled = true, labs = "2-11", location = "swedencentral" }
-    basic      = { enabled = true, labs = "1-4", location = "swedencentral" }
+    common     = { enabled = true, labs = "2-11", location = "polandcentral" }
+    basic      = { enabled = true, labs = "1-4", location = "polandcentral" }
     function   = { enabled = true, labs = "5-6", location = "polandcentral" }
     vm         = { enabled = true, labs = "7-9", location = "polandcentral" }
     advanced   = { enabled = true, labs = "10", location = "polandcentral" }
@@ -42,7 +42,7 @@ variable "location" {
   EOT
   nullable    = false
   type        = string
-  default     = "swedencentral"
+  default     = "polandcentral"
 }
 
 variable "sops_encryption_key_name" {

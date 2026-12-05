@@ -1,6 +1,10 @@
 resource "azurerm_resource_group" "common" {
   for_each = { for k, v in var.common_resource_groups : k => v if v.enabled }
 
+  lifecycle {
+    ignore_changes = [location]
+  }
+
   name     = local.rg[each.key]
   location = each.value.location
   tags = merge(local.project_tags, {

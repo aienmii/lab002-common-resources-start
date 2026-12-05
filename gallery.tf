@@ -35,3 +35,9 @@ output "gallery" {
     images = [azurerm_shared_image.base.name]
   }
 }
+
+variable "gallery_reader_ids" {
+  description = "objec id "
+  type        = set(string)
+  default     = []
+}
